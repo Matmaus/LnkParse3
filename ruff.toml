@@ -1,4 +1,7 @@
 line-length = 100
+# The package supports Python 3.10+, keep the rules and the formatter aligned with it.
+# Without this, ruff assumes 3.11 and suggests APIs unavailable on 3.10 (e.g. datetime.UTC).
+target-version = "py310"
 
 [lint]
 ignore = [
