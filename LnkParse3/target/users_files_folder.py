@@ -34,6 +34,8 @@ After inner data:
 
 # https://github.com/libyal/libfwsi/blob/main/documentation/Windows%20Shell%20Item%20format.asciidoc#43-delegate-folder-shell-items
 class UsersFilesFolder(LnkTargetBase):
+    HAS_EXTENSION_BLOCKS = True
+
     def __init__(self, *args, **kwargs):
         self.name = "Users files folder"
         super().__init__(*args, **kwargs)
@@ -69,4 +71,5 @@ class UsersFilesFolder(LnkTargetBase):
         item["file_entry"] = self.file_entry().as_item()
         item["delegate_class_id"] = self.delegate_class_id()
         item["delegate_folder_id"] = self.delegate_folder_id()
+        item["extension_blocks"] = self.extension_blocks_dict()
         return item

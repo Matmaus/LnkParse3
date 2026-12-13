@@ -1,6 +1,8 @@
 import warnings
+from struct import error as StructError  # noqa: N812
 from struct import unpack
 
+from LnkParse3.extension_block_factory import ExtensionBlockFactory
 from LnkParse3.text_processor import TextProcessor
 
 
@@ -21,6 +23,8 @@ the items in that part of the namespace.
 
 
 class LnkTargetBase:
+    HAS_EXTENSION_BLOCKS = False
+
     SHELL_ITEM_SHEL_FS_FOLDER = {
         # FIXME: Temporary solution for not make a breaking change
         0x05: "Is Unicode directory",
@@ -58,6 +62,50 @@ class LnkTargetBase:
         )
         warnings.warn(msg)
         return "Unknown"
+
+    def extension_blocks(self):
+        if not self.HAS_EXTENSION_BLOCKS or len(self._raw_target) < 4:
+            return []
+
+        offset = unpack("<H", self._raw_target[-2:])[0]
+        start = offset - self.SIZE_OF_TARGET_SIZE
+        if offset < 4 or start < 0:
+            return []
+
+        blocks = []
+        position = start
+        while position + 10 <= len(self._raw_target):
+            size = unpack("<H", self._raw_target[position : position + 2])[0]
+            if size < 10 or position + size > len(self._raw_target):
+                break
+
+            data = self._raw_target[position : position + size]
+            block = ExtensionBlockFactory(indata=data).extension_block(cp=self.cp)
+            if block is None:
+                break
+
+            blocks.append(block)
+            position += size
+
+        return blocks
+
+    def extension_blocks_dict(self):
+        extension_blocks = []
+        for block in self.extension_blocks():
+            try:
+                extension_blocks.append(block.as_dict())
+            except (StructError, ValueError) as e:
+                signature = block.signature()
+                msg = f"Error while parsing extension block 0x{signature:08X} ({e})"
+                warnings.warn(msg)
+                extension_blocks.append(
+                    {
+                        "size": block.size(),
+                        "version": block.version(),
+                        "signature": f"0x{signature:08X}",
+                    }
+                )
+        return extension_blocks
 
     def as_item(self):
         return {

@@ -128,17 +128,37 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "C:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2013-06-07T22:00:04+00:00",
+                        "creation_time": "2012-07-26T05:38:00+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 4127,
+                            "sequence_number": 1
+                        },
+                        "first_extension_block_offset": 22,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Windows",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 60,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 48,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -147,6 +167,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2013-05-24T21:47:12+00:00",
+                        "creation_time": "2012-07-26T05:38:02+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 7305,
+                            "sequence_number": 1
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "SysWOW64",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 62,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -155,6 +193,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2012-07-26T08:13:00+00:00",
+                        "creation_time": "2012-07-26T08:13:00+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 7559,
+                            "sequence_number": 1
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "WindowsPowerShell",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 80,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -163,6 +219,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2013-05-24T21:47:22+00:00",
+                        "creation_time": "2012-07-26T08:13:00+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 7560,
+                            "sequence_number": 1
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "v1.0",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 54,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 20,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -171,6 +245,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2012-07-26T01:26:46+00:00",
+                        "creation_time": "2012-07-26T01:26:46+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 63999,
+                            "sequence_number": 1
+                        },
+                        "first_extension_block_offset": 30,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "powershell.exe",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 74,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 32,
                 "file_size": 454656,
                 "flags": "Is file",

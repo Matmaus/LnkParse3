@@ -29,6 +29,8 @@ https://github.com/libyal/libfwsi/blob/master/documentation/Windows%20Shell%20It
 
 # TODO: rename to volume_shell_item
 class MyComputer(LnkTargetBase):
+    HAS_EXTENSION_BLOCKS = True
+
     FLAGS = {
         0x01: "Has name",
         0x02: "Unknown",
@@ -64,4 +66,5 @@ class MyComputer(LnkTargetBase):
             item["volume_name"] = self.volume_name()
         else:
             item["volume_identifier"] = self.volume_identifier()
+        item["extension_blocks"] = self.extension_blocks_dict()
         return item

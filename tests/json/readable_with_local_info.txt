@@ -23,6 +23,11 @@ Windows Shortcut Information:
             Sort index: Users
             Sort index value: 68
             Guid: 59031A47-3F72-44A7-89C5-5595FE6B30EE
+            Extension blocks:
+            -  Size: 38
+               Version: 1
+               Signature: '0xBEEF0026'
+               Data: 10 00 00 00 c4 ac e4 6d ac fd d3 01 65 d3 9b 2b 62 1a d6 01 65 d3 9b 2b 62 1a d6 01 14 00
       -  Users files folder:
             Signature: CFSF
             File entry:
@@ -32,20 +37,63 @@ Windows Shortcut Information:
                   Modification time: 2019-01-16 18:17:20+00:00
                   File attribute flags: 18
                   Primary name: AppData
+                  Extension blocks: []
             Delegate class id: 5E591A74-DF96-48D3-8D67-1733BCEE28BA
             Delegate folder id: DFFACDC5-679F-4156-8947-C5C76BC0B67F
+            Extension blocks:
+            -  Size: 64
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-06-06 15:38:36+00:00
+               Access time: 2019-01-16 18:17:20+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 81771
+                  Sequence number: 2
+               Localized name offset: 0
+               Long name: AppData
+               Localized name: null
+               First extension block offset: 66
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2020-04-16 05:22:08+00:00
             File attribute flags: 48
             Primary name: Roaming
+            Extension blocks:
+            -  Size: 64
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-06-06 15:38:36+00:00
+               Access time: 2020-04-16 05:22:08+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 81772
+                  Sequence number: 2
+               Localized name offset: 0
+               Long name: Roaming
+               Localized name: null
+               First extension block offset: 22
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2020-04-26 10:29:24+00:00
             File attribute flags: 16
             Primary name: .minecraft
+            Extension blocks:
+            -  Size: 70
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-08-30 23:42:24+00:00
+               Access time: 2020-04-26 10:29:24+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 36
+                  Sequence number: 66
+               Localized name offset: 0
+               Long name: .minecraft
+               Localized name: null
+               First extension block offset: 26
       Index: 78
 
    LINK INFO:

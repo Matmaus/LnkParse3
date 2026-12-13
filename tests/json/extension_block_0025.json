@@ -1,0 +1,258 @@
+{
+    "data": {
+        "command_line_arguments": "\"/U:C:\\Users\\Administrator\\Downloads\\Compressed\\[Ryuugames] RY-r81304 ENG\\[Ryuugames] Full Metal Daemon Muramasa\\Uninstall\\uninstall.xml\"",
+        "icon_location": "C:\\Users\\Administrator\\Downloads\\Compressed\\[Ryuugames] RY-r81304 ENG\\[Ryuugames] Full Metal Daemon Muramasa\\Uninstall\\uninstall.exe",
+        "relative_path": ".\\Uninstall\\uninstall.exe"
+    },
+    "extra": {
+        "DISTRIBUTED_LINK_TRACKER_BLOCK": {
+            "birth_droid_file_identifier": "DF01584F-01A2-11EC-80C2-FAFB4A1DCC39",
+            "birth_droid_volume_identifier": "918FD548-F665-4BDD-86FC-D82B87AB7C63",
+            "droid_file_identifier": "DF01584F-01A2-11EC-80C2-FAFB4A1DCC39",
+            "droid_volume_identifier": "918FD548-F665-4BDD-86FC-D82B87AB7C63",
+            "length": 88,
+            "machine_identifier": "whatuptime-com",
+            "size": 96,
+            "version": 0
+        },
+        "ICON_LOCATION_BLOCK": {
+            "size": 788,
+            "target_ansi": "%USERPROFILE%\\Downloads\\Compressed\\[Ryuugames] RY-r81304 ENG\\[Ryuugames] Full Metal Daemon Muramasa\\Uninstall\\uninstall.exe",
+            "target_unicode": "%USERPROFILE%\\Downloads\\Compressed\\[Ryuugames] RY-r81304 ENG\\[Ryuugames] Full Metal Daemon Muramasa\\Uninstall\\uninstall.exe"
+        },
+        "KNOWN_FOLDER_LOCATION_BLOCK": {
+            "known_folder_id": "374DE290-123F-4565-9164-39C4925E467B",
+            "offset": 70,
+            "size": 28
+        },
+        "METADATA_PROPERTIES_BLOCK": {
+            "property_store": [
+                {
+                    "format_id": "46588AE2-4CBC-4338-BBFC-139326986DCE",
+                    "serialized_property_values": [
+                        {
+                            "id": 4,
+                            "value": "S-1-5-21-2596544472-758049753-2354318732-500",
+                            "value_size": 109,
+                            "value_type": "VT_LPWSTR"
+                        }
+                    ],
+                    "storage_size": 137,
+                    "version": "0x53505331"
+                }
+            ],
+            "size": 149
+        },
+        "SPECIAL_FOLDER_LOCATION_BLOCK": {
+            "offset": 70,
+            "size": 16,
+            "special_folder_id": 4294967295
+        }
+    },
+    "header": {
+        "accessed_time": "2021-08-25T19:52:16+00:00",
+        "creation_time": "2021-08-25T19:52:16+00:00",
+        "file_flags": [
+            "FILE_ATTRIBUTE_ARCHIVE"
+        ],
+        "file_size": 5180144,
+        "guid": "00021401-0000-0000-C000-000000000046",
+        "header_size": 76,
+        "hotkey": "UNSET - UNSET {0x0000}",
+        "icon_index": 0,
+        "link_flags": [
+            "HasTargetIDList",
+            "HasLinkInfo",
+            "HasRelativePath",
+            "HasArguments",
+            "HasIconLocation",
+            "IsUnicode",
+            "HasExpIcon"
+        ],
+        "modified_time": "2021-08-25T19:52:16+00:00",
+        "r_file_flags": 32,
+        "r_hotkey": 0,
+        "r_link_flags": 16619,
+        "reserved0": 0,
+        "reserved1": 0,
+        "reserved2": 0,
+        "windowstyle": "SW_SHOWNORMAL"
+    },
+    "link_info": {
+        "common_network_relative_link_offset": 0,
+        "common_path_suffix": "",
+        "common_path_suffix_offset": 178,
+        "link_info_flags": 1,
+        "link_info_header_size": 28,
+        "link_info_size": 179,
+        "local_base_path": "C:\\Users\\Administrator\\Downloads\\Compressed\\[Ryuugames] RY-r81304 ENG\\[Ryuugames] Full Metal Daemon Muramasa\\Uninstall\\uninstall.exe",
+        "local_base_path_offset": 45,
+        "location": "Local",
+        "location_info": {
+            "drive_serial_number": "0x42711ca0",
+            "drive_type": "DRIVE_FIXED",
+            "r_drive_type": 3,
+            "volume_id_size": 17,
+            "volume_label": "",
+            "volume_label_offset": 16
+        },
+        "volume_id_offset": 28
+    },
+    "size": 2568,
+    "target": {
+        "index": 78,
+        "items": [
+            {
+                "class": "Root Folder",
+                "extension_blocks": [],
+                "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
+                "sort_index": "My Computer",
+                "sort_index_value": 80
+            },
+            {
+                "class": "Volume Item",
+                "extension_blocks": [
+                    {
+                        "data": "11 00 00 00 01 b6 81 73 56 37 d2 01 35 a4 a5 b6 c6 98 d7 01 14 00",
+                        "signature": "0xBEEF0025",
+                        "size": 30,
+                        "version": 0
+                    }
+                ],
+                "flags": "0xe",
+                "volume_identifier": "374DE290-123F-4565-9164-39C4925E467B"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-08-25T19:50:50+00:00",
+                        "creation_time": "2021-08-10T14:53:42+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 89687,
+                            "sequence_number": 11
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Compressed",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 70,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2021-08-25T19:50:50+00:00",
+                "primary_name": "COMPRE~1"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-08-25T19:50:50+00:00",
+                        "creation_time": "2021-08-25T19:50:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 162645,
+                            "sequence_number": 3
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "[Ryuugames] RY-r81304 ENG",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 100,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2021-08-25T19:50:50+00:00",
+                "primary_name": "_RYUUG~1"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-08-25T19:52:58+00:00",
+                        "creation_time": "2021-08-25T19:50:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 162652,
+                            "sequence_number": 3
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "[Ryuugames] Full Metal Daemon Muramasa",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 126,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2021-08-25T19:52:58+00:00",
+                "primary_name": "_RYUUG~1"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-08-25T19:53:22+00:00",
+                        "creation_time": "2021-08-25T19:52:18+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 94707,
+                            "sequence_number": 7
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Uninstall",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 68,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2021-08-25T19:53:22+00:00",
+                "primary_name": "UNINST~1"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-08-25T19:52:18+00:00",
+                        "creation_time": "2021-08-25T19:52:18+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 94708,
+                            "sequence_number": 8
+                        },
+                        "first_extension_block_offset": 28,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "uninstall.exe",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 76,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 32,
+                "file_size": 5180144,
+                "flags": "Is file",
+                "modification_time": "2021-08-25T19:52:18+00:00",
+                "primary_name": "UNINST~1.EXE"
+            }
+        ],
+        "size": 636
+    }
+}

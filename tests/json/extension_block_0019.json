@@ -1,0 +1,129 @@
+{
+    "data": {
+        "relative_path": "..\\..\\..\\..\\..\\OneDrive\\Videos\\Documents\\Desktop\\1.20\\yanai.py",
+        "working_directory": "C:\\Users\\ddre4\\OneDrive\\Videos\\Documents\\Desktop\\1.20"
+    },
+    "extra": {
+        "DISTRIBUTED_LINK_TRACKER_BLOCK": {
+            "birth_droid_file_identifier": "E740EAFB-B54D-11F1-B8DC-60FF9EE4B0B8",
+            "birth_droid_volume_identifier": "0826338E-55B3-4EC9-B792-426B7C541572",
+            "droid_file_identifier": "E740EAFB-B54D-11F1-B8DC-60FF9EE4B0B8",
+            "droid_volume_identifier": "0826338E-55B3-4EC9-B792-426B7C541572",
+            "length": 88,
+            "machine_identifier": "yangspc",
+            "size": 96,
+            "version": 0
+        },
+        "METADATA_PROPERTIES_BLOCK": {
+            "property_store": [
+                {
+                    "format_id": "446D16B1-8DAD-4870-A748-402EA43D788C",
+                    "serialized_property_values": [
+                        {
+                            "id": 104,
+                            "value": null,
+                            "value_size": 29,
+                            "value_type": "VT_CLSID"
+                        }
+                    ],
+                    "storage_size": 57,
+                    "version": "0x53505331"
+                }
+            ],
+            "size": 69
+        }
+    },
+    "header": {
+        "accessed_time": "2026-09-21T10:12:49+00:00",
+        "creation_time": "2026-09-21T10:04:47+00:00",
+        "file_flags": [
+            "FILE_ATTRIBUTE_ARCHIVE",
+            "FILE_ATTRIBUTE_REPARSE_POINT"
+        ],
+        "file_size": 2046,
+        "guid": "00021401-0000-0000-C000-000000000046",
+        "header_size": 76,
+        "hotkey": "UNSET - UNSET {0x0000}",
+        "icon_index": 0,
+        "link_flags": [
+            "HasTargetIDList",
+            "HasLinkInfo",
+            "HasRelativePath",
+            "HasWorkingDir",
+            "IsUnicode",
+            "DisableKnownFolderTracking"
+        ],
+        "modified_time": "2026-09-21T10:06:56+00:00",
+        "r_file_flags": 1056,
+        "r_hotkey": 0,
+        "r_link_flags": 2097307,
+        "reserved0": 0,
+        "reserved1": 0,
+        "reserved2": 0,
+        "windowstyle": "SW_SHOWNORMAL"
+    },
+    "link_info": {
+        "common_network_relative_link_offset": 0,
+        "common_path_suffix": "",
+        "common_path_suffix_offset": 115,
+        "link_info_flags": 1,
+        "link_info_header_size": 28,
+        "link_info_size": 116,
+        "local_base_path": "C:\\Users\\ddre4\\OneDrive\\Videos\\Documents\\Desktop\\1.20\\yanai.py",
+        "local_base_path_offset": 52,
+        "location": "Local",
+        "location_info": {
+            "drive_serial_number": "0xd0556e7e",
+            "drive_type": "DRIVE_FIXED",
+            "r_drive_type": 3,
+            "volume_id_size": 24,
+            "volume_label": "Windows",
+            "volume_label_offset": 16
+        },
+        "volume_id_offset": 28
+    },
+    "size": 3731,
+    "target": {
+        "index": 78,
+        "items": [
+            {
+                "class": "Root Folder",
+                "extension_blocks": [
+                    {
+                        "data": "00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 df 03",
+                        "signature": "0xBEEF0013",
+                        "size": 42,
+                        "version": 0
+                    }
+                ],
+                "guid": "DFD503B9-23A3-03AB-0400-00000000A703",
+                "sort_index": "Internet Explorer",
+                "sort_index_value": 0
+            },
+            {
+                "class": "Control panel CPL file",
+                "comments": "\u00ac\u0019",
+                "cpl_file_path": " ",
+                "extension_blocks": [
+                    {
+                        "folder_type_identifier": "7FDE1A1E-8B31-49A5-93B8-6BE14CFA4943",
+                        "signature": "0xBEEF0019",
+                        "size": 42,
+                        "version": 0
+                    }
+                ],
+                "name": "",
+                "signature": "0x19810447"
+            },
+            {
+                "class": "Control panel CPL file",
+                "comments": "n",
+                "cpl_file_path": " ",
+                "extension_blocks": [],
+                "name": "",
+                "signature": "0x198103B6"
+            }
+        ],
+        "size": 3134
+    }
+}

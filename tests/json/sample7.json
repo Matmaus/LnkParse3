@@ -47,17 +47,34 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "C:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": null,
+                        "creation_time": null,
+                        "file_reference": null,
+                        "first_extension_block_offset": 26,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "ProgramData",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 68,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -66,6 +83,21 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": null,
+                        "creation_time": null,
+                        "file_reference": null,
+                        "first_extension_block_offset": 26,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "V\u041a_DJ",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 56,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is Unicode directory",
@@ -74,6 +106,21 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": null,
+                        "creation_time": null,
+                        "file_reference": null,
+                        "first_extension_block_offset": 34,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "V\u041a_DJ.exe",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 0,
                 "file_size": 0,
                 "flags": "Is Unicode file",

@@ -94,6 +94,7 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "59031A47-3F72-44A7-89C5-5595FE6B30EE",
                 "sort_index": "Users",
                 "sort_index_value": 68
@@ -102,8 +103,27 @@
                 "class": "Users files folder",
                 "delegate_class_id": "5E591A74-DF96-48D3-8D67-1733BCEE28BA",
                 "delegate_folder_id": "DFFACDC5-679F-4156-8947-C5C76BC0B67F",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-06-08T10:35:52+00:00",
+                        "creation_time": "2020-06-08T10:35:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 501,
+                            "sequence_number": 2
+                        },
+                        "first_extension_block_offset": 66,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "AppData",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 60,
+                        "version": 8
+                    }
+                ],
                 "file_entry": {
                     "class": "File entry",
+                    "extension_blocks": [],
                     "file_attribute_flags": 8210,
                     "file_size": 0,
                     "flags": "Is directory",
@@ -114,6 +134,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-06-26T18:34:42+00:00",
+                        "creation_time": "2020-06-08T10:35:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 520,
+                            "sequence_number": 2
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Local",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 56,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 8208,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -122,6 +160,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-01-20T23:53:24+00:00",
+                        "creation_time": "2020-06-08T10:35:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 521,
+                            "sequence_number": 2
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Temp",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 54,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 8208,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -130,6 +186,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-01-20T23:53:24+00:00",
+                        "creation_time": "2021-01-20T23:53:24+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 37067,
+                            "sequence_number": 19
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "MZ\u0090",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 52,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 8224,
                 "file_size": 2379344,
                 "flags": "Is file",

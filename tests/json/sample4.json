@@ -142,6 +142,14 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [
+                    {
+                        "data": "10 00 00 00 8a e7 3e 63 25 4b d6 01 3a db 09 67 0b 7f d6 01 27 02 0a 67 0b 7f d6 01 14 00",
+                        "signature": "0xBEEF0026",
+                        "size": 38,
+                        "version": 1
+                    }
+                ],
                 "guid": "59031A47-3F72-44A7-89C5-5595FE6B30EE",
                 "sort_index": "Users",
                 "sort_index_value": 68
@@ -150,8 +158,24 @@
                 "class": "Users files folder",
                 "delegate_class_id": "5E591A74-DF96-48D3-8D67-1733BCEE28BA",
                 "delegate_folder_id": "DFFACDC5-679F-4156-8947-C5C76BC0B67F",
+                "extension_blocks": [
+                    {
+                        "access_time": null,
+                        "creation_time": null,
+                        "file_reference": null,
+                        "first_extension_block_offset": 66,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "AppData",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 9
+                    }
+                ],
                 "file_entry": {
                     "class": "File entry",
+                    "extension_blocks": [],
                     "file_attribute_flags": 16,
                     "file_size": 0,
                     "flags": "Is directory",
@@ -162,6 +186,21 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-09-04T21:40:08+00:00",
+                        "creation_time": "2020-06-25T19:18:22+00:00",
+                        "file_reference": null,
+                        "first_extension_block_offset": 22,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Roaming",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -170,6 +209,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-09-10T19:48:40+00:00",
+                        "creation_time": "2020-08-23T13:59:18+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 3204,
+                            "sequence_number": 17
+                        },
+                        "first_extension_block_offset": 26,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": ".minecraft",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 70,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",

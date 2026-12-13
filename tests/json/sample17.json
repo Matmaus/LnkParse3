@@ -166,12 +166,21 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [
+                    {
+                        "data": "11 00 00 00 ac d5 fc 30 9b f1 cf 01 d2 56 ef 9d 62 33 d7 01 3f 61 4b 45 16 fc d6 01 14 00",
+                        "signature": "0xBEEF0026",
+                        "size": 38,
+                        "version": 1
+                    }
+                ],
                 "flags": "0xe",
                 "volume_identifier": "374DE290-123F-4565-9164-39C4925E467B"
             }

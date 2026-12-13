@@ -39,17 +39,20 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "C:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [],
                 "file_attribute_flags": 16,
                 "file_size": 1048576,
                 "flags": "Is Unicode directory",
@@ -58,6 +61,7 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [],
                 "file_attribute_flags": 16,
                 "file_size": 1048576,
                 "flags": "Is Unicode directory",
@@ -66,6 +70,7 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [],
                 "file_attribute_flags": 0,
                 "file_size": 1048576,
                 "flags": "Is Unicode file",

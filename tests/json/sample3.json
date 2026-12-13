@@ -61,12 +61,14 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xe",
                 "volume_identifier": "20060182-0831-0003-0000-000000000300"
             },
@@ -74,6 +76,7 @@
                 "class": "Control panel CPL file",
                 "comments": "rage",
                 "cpl_file_path": "",
+                "extension_blocks": [],
                 "name": "",
                 "signature": "0x20050570"
             },
@@ -81,6 +84,7 @@
                 "class": "Control panel CPL file",
                 "comments": "",
                 "cpl_file_path": "",
+                "extension_blocks": [],
                 "name": "",
                 "signature": "0x200602C2"
             }

@@ -71,17 +71,37 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "E:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2018-05-01T17:00:00+00:00",
+                        "creation_time": "2016-05-05T08:47:24+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 3918240,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 18,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "\u00a0",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 48,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 22,
                 "file_size": 0,
                 "flags": "Is Unicode directory",
@@ -90,6 +110,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2018-05-01T17:00:00+00:00",
+                        "creation_time": "2018-04-19T07:32:00+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 6456032,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 26,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "\u00a0.exe",
+                        "long_name_offset": 42,
+                        "signature": "0xBEEF0004",
+                        "size": 56,
+                        "version": 8
+                    }
+                ],
                 "file_attribute_flags": 7,
                 "file_size": 155648,
                 "flags": "Is Unicode file",

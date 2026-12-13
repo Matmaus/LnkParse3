@@ -69,17 +69,37 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "C:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2008-09-12T20:27:18+00:00",
+                        "creation_time": "2008-09-12T20:27:10+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 7683,
+                            "sequence_number": 7925
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "test",
+                        "long_name_offset": 38,
+                        "signature": "0xBEEF0004",
+                        "size": 50,
+                        "version": 7
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -88,6 +108,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2008-09-12T20:27:18+00:00",
+                        "creation_time": "2008-09-12T20:27:18+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 28205,
+                            "sequence_number": 406
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "a.txt",
+                        "long_name_offset": 38,
+                        "signature": "0xBEEF0004",
+                        "size": 52,
+                        "version": 7
+                    }
+                ],
                 "file_attribute_flags": 32,
                 "file_size": 0,
                 "flags": "Is file",

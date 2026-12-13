@@ -21,6 +21,8 @@ from LnkParse3.target.lnk_target_base import LnkTargetBase
 
 
 class RootFolder(LnkTargetBase):
+    HAS_EXTENSION_BLOCKS = True
+
     # https://github.com/libyal/libfwsi/blob/master/documentation/Windows%20Shell%20Item%20format.asciidoc#321-sort-index
     SORT_INDEX = {
         0x00: "Internet Explorer",
@@ -59,6 +61,7 @@ class RootFolder(LnkTargetBase):
         item["sort_index"] = self.sort_index()
         item["sort_index_value"] = self.sort_index_value()
         item["guid"] = self.guid()
+        item["extension_blocks"] = self.extension_blocks_dict()
         return item
 
     def sort_index_value(self):
@@ -73,9 +76,3 @@ class RootFolder(LnkTargetBase):
         start, end = 2, 18
         guid = self._raw_target[start:end]
         return guid
-
-    def extension_block(self):
-        if self.item_id_size() > 20:
-            # TODO: Extension block
-            return
-        return

@@ -23,51 +23,151 @@ Windows Shortcut Information:
             Sort index: My Computer
             Sort index value: 80
             Guid: 20D04FE0-3AEA-1069-A2D8-08002B30309D
+            Extension blocks: []
       -  Volume Item:
             Flags: '0xf'
             Volume name: Z:\
+            Extension blocks: []
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2020-07-28 05:57:04+00:00
             File attribute flags: 48
             Primary name: AML24F~C
+            Extension blocks:
+            -  Size: 84
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2007-01-25 17:44:22+00:00
+               Access time: 2020-08-24 06:25:08+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 73255
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: A - LM METAL LIFT
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2020-03-25 08:41:42+00:00
             File attribute flags: 48
             Primary name: 0AQ2M9~8
+            Extension blocks:
+            -  Size: 180
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2007-01-25 18:45:08+00:00
+               Access time: 2020-08-20 10:11:26+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 149965
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: 01.OBCHOD - BROŽURY - Prodejní a technické informace o produktech
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2019-11-11 11:52:34+00:00
             File attribute flags: 48
             Primary name: ETN
+            Extension blocks:
+            -  Size: 56
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2007-01-11 20:01:08+00:00
+               Access time: 2020-08-20 04:49:20+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 151135
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: ETN
+               Localized name: null
+               First extension block offset: 18
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2019-11-22 07:12:16+00:00
             File attribute flags: 16
             Primary name: EAH18X~X
+            Extension blocks:
+            -  Size: 80
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-11-23 11:30:58+00:00
+               Access time: 2020-08-20 04:49:22+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 420668
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: ETN-Katalog-ENG
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2018-11-23 11:31:10+00:00
             File attribute flags: 16
             Primary name: KFACY0~T
+            Extension blocks:
+            -  Size: 88
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-11-23 11:31:06+00:00
+               Access time: 2020-08-24 07:43:14+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 421188
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: Katalog ETN 10_2017
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: 2018-11-23 11:31:10+00:00
             File attribute flags: 16
             Primary name: LS87NY~7
+            Extension blocks:
+            -  Size: 78
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-11-23 11:31:10+00:00
+               Access time: 2020-08-24 07:43:14+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 421225
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: Lift-programme
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is file
             File size: 21895266
             Modification time: 2017-10-05 10:29:28+00:00
             File attribute flags: 32
             Primary name: EWYM7F~E.PDF
+            Extension blocks:
+            -  Size: 104
+               Version: 9
+               Signature: '0xBEEF0004'
+               Creation time: 2018-11-23 11:31:10+00:00
+               Access time: 2019-09-23 06:52:12+00:00
+               Long name offset: 46
+               File reference:
+                  Mft entry index: 421226
+                  Sequence number: 0
+               Localized name offset: 0
+               Long name: ETN-lift programme 2017.pdf
+               Localized name: null
+               First extension block offset: 28
       Index: 78
 
    LINK INFO:

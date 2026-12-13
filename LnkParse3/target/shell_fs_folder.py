@@ -30,6 +30,8 @@ from LnkParse3.target.lnk_target_base import LnkTargetBase
 # TODO: rename to file_entry
 # https://github.com/libyal/libfwsi/blob/master/documentation/Windows%20Shell%20Item%20format.asciidoc#34-file-entry-shell-item
 class ShellFSFolder(LnkTargetBase):
+    HAS_EXTENSION_BLOCKS = True
+
     def __init__(self, *args, **kwargs):
         self.name = "File entry"
         super().__init__(*args, **kwargs)
@@ -41,6 +43,7 @@ class ShellFSFolder(LnkTargetBase):
         item["modification_time"] = self.modification_time()
         item["file_attribute_flags"] = self.file_attribute_flags()
         item["primary_name"] = self.primary_name()
+        item["extension_blocks"] = self.extension_blocks_dict()
         return item
 
     # dup: ./my_computer.py flags()

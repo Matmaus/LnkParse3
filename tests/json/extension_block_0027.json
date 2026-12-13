@@ -1,0 +1,72 @@
+{
+    "data": {},
+    "extra": {},
+    "header": {
+        "accessed_time": null,
+        "creation_time": null,
+        "file_flags": [],
+        "file_size": 0,
+        "guid": "00021401-0000-0000-C000-000000000046",
+        "header_size": 76,
+        "hotkey": "UNSET - UNSET {0x0000}",
+        "icon_index": 0,
+        "link_flags": [
+            "HasTargetIDList",
+            "IsUnicode",
+            "EnableTargetMetadata"
+        ],
+        "modified_time": null,
+        "r_file_flags": 0,
+        "r_hotkey": 0,
+        "r_link_flags": 524417,
+        "reserved0": 0,
+        "reserved1": 0,
+        "reserved2": 0,
+        "windowstyle": "SW_SHOWNORMAL"
+    },
+    "link_info": {},
+    "size": 1813,
+    "target": {
+        "index": 78,
+        "items": [
+            {
+                "class": "Root Folder",
+                "extension_blocks": [],
+                "guid": "4234D49B-0245-4DF3-B780-3893943456E1",
+                "sort_index": "My Games",
+                "sort_index_value": 128
+            },
+            {
+                "class": "Control panel CPL file",
+                "comments": "\u00ff]",
+                "cpl_file_path": "\b",
+                "extension_blocks": [
+                    {
+                        "property_store": [
+                            {
+                                "format_id": "FFAE9DB7-1C8D-43FF-818C-84403AA3732D",
+                                "serialized_property_values": [
+                                    {
+                                        "id": 100,
+                                        "value": "Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy",
+                                        "value_size": 129,
+                                        "value_type": "VT_LPWSTR"
+                                    }
+                                ],
+                                "storage_size": 157,
+                                "version": "0x53505331"
+                            }
+                        ],
+                        "property_store_size": 157,
+                        "signature": "0xBEEF0027",
+                        "size": 171,
+                        "version": 0
+                    }
+                ],
+                "name": "",
+                "signature": "0x504105FC"
+            }
+        ],
+        "size": 1731
+    }
+}

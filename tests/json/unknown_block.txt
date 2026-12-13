@@ -23,27 +23,65 @@ Windows Shortcut Information:
             Sort index: My Computer
             Sort index value: 80
             Guid: 20D04FE0-3AEA-1069-A2D8-08002B30309D
+            Extension blocks: []
       -  Volume Item:
             Flags: '0xf'
             Volume name: C:\
+            Extension blocks: []
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: null
             File attribute flags: 16
             Primary name: Windows
+            Extension blocks:
+            -  Size: 60
+               Version: 8
+               Signature: '0xBEEF0004'
+               Creation time: null
+               Access time: null
+               Long name offset: 42
+               File reference: null
+               Localized name offset: 0
+               Long name: Windows
+               Localized name: null
+               First extension block offset: 22
       -  File entry:
             Flags: Is directory
             File size: 0
             Modification time: null
             File attribute flags: 16
             Primary name: system32
+            Extension blocks:
+            -  Size: 62
+               Version: 8
+               Signature: '0xBEEF0004'
+               Creation time: null
+               Access time: null
+               Long name offset: 42
+               File reference: null
+               Localized name offset: 0
+               Long name: system32
+               Localized name: null
+               First extension block offset: 24
       -  File entry:
             Flags: Is file
             File size: 0
             Modification time: null
             File attribute flags: 0
             Primary name: cmd.exe
+            Extension blocks:
+            -  Size: 60
+               Version: 8
+               Signature: '0xBEEF0004'
+               Creation time: null
+               Access time: null
+               Long name offset: 42
+               File reference: null
+               Localized name offset: 0
+               Long name: cmd.exe
+               Localized name: null
+               First extension block offset: 22
       Index: 78
 
    LINK INFO: {}

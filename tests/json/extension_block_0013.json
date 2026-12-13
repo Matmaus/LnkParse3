@@ -1,0 +1,202 @@
+{
+    "data": {
+        "relative_path": ".\\CreamInstaller.exe",
+        "working_directory": "C:\\Users\\Pongo\\Downloads\\Tutorials + CreamAPI DLC Unlocker\\Tutorials + CreamAPI DLC Unlocker\\DLC Unlocker"
+    },
+    "extra": {
+        "DISTRIBUTED_LINK_TRACKER_BLOCK": {
+            "birth_droid_file_identifier": "6127797A-E4F6-11F1-8BA4-D4939044E00A",
+            "birth_droid_volume_identifier": "894FC754-5BA6-47EE-B93A-3503B89BF7FA",
+            "droid_file_identifier": "6127797A-E4F6-11F1-8BA4-D4939044E00A",
+            "droid_volume_identifier": "894FC754-5BA6-47EE-B93A-3503B89BF7FA",
+            "length": 88,
+            "machine_identifier": "juan",
+            "size": 96,
+            "version": 0
+        },
+        "METADATA_PROPERTIES_BLOCK": {
+            "property_store": [
+                {
+                    "format_id": "DABD30ED-0043-4789-A7F8-D013A4736622",
+                    "serialized_property_values": [
+                        {
+                            "id": 100,
+                            "value": "DLC Unlocker (C:\\Users\\Pongo\\Downloads\\Tutorials + CreamAPI DLC Unlocker\\Tutorials + CreamAPI DLC Unlocker)",
+                            "value_size": 233,
+                            "value_type": "VT_LPWSTR"
+                        }
+                    ],
+                    "storage_size": 261,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "B725F130-47EF-101A-A5F1-02608C9EEBAC",
+                    "serialized_property_values": [
+                        {
+                            "id": 10,
+                            "value": "CreamInstaller.exe",
+                            "value_size": 57,
+                            "value_type": "VT_LPWSTR"
+                        },
+                        {
+                            "id": 15,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_FILETIME"
+                        },
+                        {
+                            "id": 12,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_UI8"
+                        },
+                        {
+                            "id": 4,
+                            "value": "Application",
+                            "value_size": 41,
+                            "value_type": "VT_LPWSTR"
+                        },
+                        {
+                            "id": 14,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_FILETIME"
+                        }
+                    ],
+                    "storage_size": 189,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "28636AA6-953D-11D2-B5D6-00C04FD918D0",
+                    "serialized_property_values": [
+                        {
+                            "id": 30,
+                            "value": "C:\\Users\\Pongo\\Downloads\\Tutorials + CreamAPI DLC Unlocker\\Tutorials + CreamAPI DLC Unlocker\\DLC Unlocker\\CreamInstaller.exe",
+                            "value_size": 269,
+                            "value_type": "VT_LPWSTR"
+                        }
+                    ],
+                    "storage_size": 297,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "446D16B1-8DAD-4870-A748-402EA43D788C",
+                    "serialized_property_values": [
+                        {
+                            "id": 104,
+                            "value": null,
+                            "value_size": 29,
+                            "value_type": "VT_CLSID"
+                        }
+                    ],
+                    "storage_size": 57,
+                    "version": "0x53505331"
+                }
+            ],
+            "size": 816
+        }
+    },
+    "header": {
+        "accessed_time": "2026-12-12T13:15:53+00:00",
+        "creation_time": "2025-04-12T15:21:40+00:00",
+        "file_flags": [
+            "FILE_ATTRIBUTE_ARCHIVE"
+        ],
+        "file_size": 151547491,
+        "guid": "00021401-0000-0000-C000-000000000046",
+        "header_size": 76,
+        "hotkey": "UNSET - UNSET {0x0000}",
+        "icon_index": 0,
+        "link_flags": [
+            "HasTargetIDList",
+            "HasLinkInfo",
+            "HasRelativePath",
+            "HasWorkingDir",
+            "IsUnicode",
+            "EnableTargetMetadata"
+        ],
+        "modified_time": "2024-07-22T18:52:52+00:00",
+        "r_file_flags": 32,
+        "r_hotkey": 0,
+        "r_link_flags": 524443,
+        "reserved0": 0,
+        "reserved1": 0,
+        "reserved2": 0,
+        "windowstyle": "SW_SHOWNORMAL"
+    },
+    "link_info": {
+        "common_network_relative_link_offset": 0,
+        "common_path_suffix": "",
+        "common_path_suffix_offset": 177,
+        "link_info_flags": 1,
+        "link_info_header_size": 28,
+        "link_info_size": 178,
+        "local_base_path": "C:\\Users\\Pongo\\Downloads\\Tutorials + CreamAPI DLC Unlocker\\Tutorials + CreamAPI DLC Unlocker\\DLC Unlocker\\CreamInstaller.exe",
+        "local_base_path_offset": 52,
+        "location": "Local",
+        "location_info": {
+            "drive_serial_number": "0x9caca09e",
+            "drive_type": "DRIVE_FIXED",
+            "r_drive_type": 3,
+            "volume_id_size": 24,
+            "volume_label": "Windows",
+            "volume_label_offset": 16
+        },
+        "volume_id_offset": 28
+    },
+    "size": 3166,
+    "target": {
+        "index": 78,
+        "items": [
+            {
+                "class": "Root Folder",
+                "extension_blocks": [
+                    {
+                        "data": "00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 7f 02",
+                        "signature": "0xBEEF0013",
+                        "size": 42,
+                        "version": 0
+                    }
+                ],
+                "guid": "DFD50259-23A3-024B-0400-000000004702",
+                "sort_index": "Internet Explorer",
+                "sort_index_value": 0
+            },
+            {
+                "class": "Control panel CPL file",
+                "comments": "",
+                "cpl_file_path": " ",
+                "extension_blocks": [],
+                "name": "",
+                "signature": "0x198103A9"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-12-12T13:15:34+00:00",
+                        "creation_time": "2025-04-12T15:21:42+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 317588,
+                            "sequence_number": 2
+                        },
+                        "first_extension_block_offset": 28,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "CreamInstaller.exe",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 86,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 32,
+                "file_size": 151547491,
+                "flags": "Is file",
+                "modification_time": "2024-07-22T18:52:52+00:00",
+                "primary_name": "CREAMI~1.EXE"
+            }
+        ],
+        "size": 1740
+    }
+}

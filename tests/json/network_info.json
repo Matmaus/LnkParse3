@@ -136,17 +136,37 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [],
                 "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
                 "sort_index": "My Computer",
                 "sort_index_value": 80
             },
             {
                 "class": "Volume Item",
+                "extension_blocks": [],
                 "flags": "0xf",
                 "volume_name": "Z:\\"
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-24T06:25:08+00:00",
+                        "creation_time": "2007-01-25T17:44:22+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 73255,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "A - LM METAL LIFT",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 84,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 48,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -155,6 +175,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-20T10:11:26+00:00",
+                        "creation_time": "2007-01-25T18:45:08+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 149965,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "01.OBCHOD - BRO\u017dURY - Prodejn\u00ed a technick\u00e9 informace o produktech",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 180,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 48,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -163,6 +201,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-20T04:49:20+00:00",
+                        "creation_time": "2007-01-11T20:01:08+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 151135,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 18,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "ETN",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 56,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 48,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -171,6 +227,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-20T04:49:22+00:00",
+                        "creation_time": "2018-11-23T11:30:58+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 420668,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "ETN-Katalog-ENG",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 80,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -179,6 +253,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-24T07:43:14+00:00",
+                        "creation_time": "2018-11-23T11:31:06+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 421188,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Katalog ETN 10_2017",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 88,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -187,6 +279,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-08-24T07:43:14+00:00",
+                        "creation_time": "2018-11-23T11:31:10+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 421225,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Lift-programme",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 78,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -195,6 +305,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2019-09-23T06:52:12+00:00",
+                        "creation_time": "2018-11-23T11:31:10+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 421226,
+                            "sequence_number": 0
+                        },
+                        "first_extension_block_offset": 28,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "ETN-lift programme 2017.pdf",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 104,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 32,
                 "file_size": 21895266,
                 "flags": "Is file",

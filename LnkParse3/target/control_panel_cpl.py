@@ -53,6 +53,8 @@ ASCII format (older):
 
 # https://github.com/libyal/libfwsi/blob/main/documentation/Windows%20Shell%20Item%20format.asciidoc#451-control-panel-cpl-file-shell-item
 class ControlPanelCPL(LnkTargetBase):
+    HAS_EXTENSION_BLOCKS = True
+
     KNOWN_SIGNATURES = {
         0x00000000,
         0xFFFFEE79,
@@ -130,4 +132,5 @@ class ControlPanelCPL(LnkTargetBase):
         item["cpl_file_path"] = self.cpl_file_path()
         item["name"] = self.name_string()
         item["comments"] = self.comments()
+        item["extension_blocks"] = self.extension_blocks_dict()
         return item

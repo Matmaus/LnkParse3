@@ -1,0 +1,303 @@
+{
+    "data": {
+        "relative_path": ".\\Xenoaisam Locale Editor.exe",
+        "working_directory": "D:\\GitHubProject\\Banzai-Escape-2-Subterranean\\Built\\LocaleEditor"
+    },
+    "extra": {
+        "DISTRIBUTED_LINK_TRACKER_BLOCK": {
+            "birth_droid_file_identifier": "FA83371D-72C2-11F1-88A0-D8CB8AC4A53D",
+            "birth_droid_volume_identifier": "03728C88-D1E9-4CB3-80B2-9DD7C4C39598",
+            "droid_file_identifier": "FA83371D-72C2-11F1-88A0-D8CB8AC4A53D",
+            "droid_volume_identifier": "03728C88-D1E9-4CB3-80B2-9DD7C4C39598",
+            "length": 88,
+            "machine_identifier": "xenoaisampcoffi",
+            "size": 96,
+            "version": 0
+        },
+        "METADATA_PROPERTIES_BLOCK": {
+            "property_store": [
+                {
+                    "format_id": "DABD30ED-0043-4789-A7F8-D013A4736622",
+                    "serialized_property_values": [
+                        {
+                            "id": 100,
+                            "value": "LocaleEditor (D:\\GitHubProject\\Banzai-Escape-2-Subterranean\\Built)",
+                            "value_size": 153,
+                            "value_type": "VT_LPWSTR"
+                        }
+                    ],
+                    "storage_size": 181,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "B725F130-47EF-101A-A5F1-02608C9EEBAC",
+                    "serialized_property_values": [
+                        {
+                            "id": 10,
+                            "value": "Xenoaisam Locale Editor.exe",
+                            "value_size": 73,
+                            "value_type": "VT_LPWSTR"
+                        },
+                        {
+                            "id": 15,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_FILETIME"
+                        },
+                        {
+                            "id": 12,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_UI8"
+                        },
+                        {
+                            "id": 4,
+                            "value": "Application",
+                            "value_size": 41,
+                            "value_type": "VT_LPWSTR"
+                        },
+                        {
+                            "id": 14,
+                            "value": null,
+                            "value_size": 21,
+                            "value_type": "VT_FILETIME"
+                        }
+                    ],
+                    "storage_size": 205,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "28636AA6-953D-11D2-B5D6-00C04FD918D0",
+                    "serialized_property_values": [
+                        {
+                            "id": 30,
+                            "value": "D:\\GitHubProject\\Banzai-Escape-2-Subterranean\\Built\\LocaleEditor\\Xenoaisam Locale Editor.exe",
+                            "value_size": 205,
+                            "value_type": "VT_LPWSTR"
+                        }
+                    ],
+                    "storage_size": 233,
+                    "version": "0x53505331"
+                },
+                {
+                    "format_id": "446D16B1-8DAD-4870-A748-402EA43D788C",
+                    "serialized_property_values": [
+                        {
+                            "id": 104,
+                            "value": null,
+                            "value_size": 29,
+                            "value_type": "VT_CLSID"
+                        }
+                    ],
+                    "storage_size": 57,
+                    "version": "0x53505331"
+                }
+            ],
+            "size": 688
+        }
+    },
+    "header": {
+        "accessed_time": "2026-08-13T07:11:22+00:00",
+        "creation_time": "2026-06-28T09:34:37+00:00",
+        "file_flags": [
+            "FILE_ATTRIBUTE_ARCHIVE"
+        ],
+        "file_size": 650752,
+        "guid": "00021401-0000-0000-C000-000000000046",
+        "header_size": 76,
+        "hotkey": "UNSET - UNSET {0x0000}",
+        "icon_index": 0,
+        "link_flags": [
+            "HasTargetIDList",
+            "HasLinkInfo",
+            "HasRelativePath",
+            "HasWorkingDir",
+            "IsUnicode",
+            "EnableTargetMetadata"
+        ],
+        "modified_time": "2026-06-12T12:15:16+00:00",
+        "r_file_flags": 524320,
+        "r_hotkey": 0,
+        "r_link_flags": 524443,
+        "reserved0": 0,
+        "reserved1": 0,
+        "reserved2": 0,
+        "windowstyle": "SW_SHOWNORMAL"
+    },
+    "link_info": {
+        "common_network_relative_link_offset": 0,
+        "common_path_suffix": "",
+        "common_path_suffix_offset": 141,
+        "link_info_flags": 1,
+        "link_info_header_size": 28,
+        "link_info_size": 142,
+        "local_base_path": "D:\\GitHubProject\\Banzai-Escape-2-Subterranean\\Built\\LocaleEditor\\Xenoaisam Locale Editor.exe",
+        "local_base_path_offset": 48,
+        "location": "Local",
+        "location_info": {
+            "drive_serial_number": "0xf6549ec1",
+            "drive_type": "DRIVE_FIXED",
+            "r_drive_type": 3,
+            "volume_id_size": 20,
+            "volume_label": "SSD",
+            "volume_label_offset": 16
+        },
+        "volume_id_offset": 28
+    },
+    "size": 1839,
+    "target": {
+        "index": 78,
+        "items": [
+            {
+                "class": "Root Folder",
+                "extension_blocks": [],
+                "guid": "20D04FE0-3AEA-1069-A2D8-08002B30309D",
+                "sort_index": "My Computer",
+                "sort_index_value": 80
+            },
+            {
+                "class": "Volume Item",
+                "extension_blocks": [],
+                "flags": "0xf",
+                "volume_name": "D:\\"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-08-13T07:07:46+00:00",
+                        "creation_time": "2026-03-23T06:31:26+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 102121,
+                            "sequence_number": 49
+                        },
+                        "first_extension_block_offset": 28,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "GitHubProject",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 76,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2026-07-24T14:42:22+00:00",
+                "primary_name": "GitHubProject"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-08-13T07:07:46+00:00",
+                        "creation_time": "2026-03-24T07:42:50+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 11563,
+                            "sequence_number": 48
+                        },
+                        "first_extension_block_offset": 44,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Banzai-Escape-2-Subterranean",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 106,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2026-08-12T14:26:52+00:00",
+                "primary_name": "Banzai-Escape-2-Subterranean"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-08-13T07:09:56+00:00",
+                        "creation_time": "2026-03-25T07:43:24+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 119023,
+                            "sequence_number": 18
+                        },
+                        "first_extension_block_offset": 20,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Built",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 60,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2026-08-12T13:39:54+00:00",
+                "primary_name": "Built"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-08-13T07:09:56+00:00",
+                        "creation_time": "2026-06-28T09:34:38+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 947478,
+                            "sequence_number": 3
+                        },
+                        "first_extension_block_offset": 28,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "LocaleEditor",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 74,
+                        "version": 9
+                    }
+                ],
+                "file_attribute_flags": 16,
+                "file_size": 0,
+                "flags": "Is directory",
+                "modification_time": "2026-06-28T09:34:56+00:00",
+                "primary_name": "LocaleEditor"
+            },
+            {
+                "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2026-08-13T07:09:56+00:00",
+                        "creation_time": "2026-06-28T09:34:38+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 947482,
+                            "sequence_number": 3
+                        },
+                        "first_extension_block_offset": 42,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Xenoaisam Locale Editor.exe",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 104,
+                        "version": 9
+                    },
+                    {
+                        "data": "08 00 2a 00",
+                        "signature": "0xBEEF0029",
+                        "size": 12,
+                        "version": 0
+                    }
+                ],
+                "file_attribute_flags": 32,
+                "file_size": 650752,
+                "flags": "Is file",
+                "modification_time": "2026-06-12T12:15:18+00:00",
+                "primary_name": "Xenoaisam Locale Editor.exe"
+            }
+        ],
+        "size": 641
+    }
+}

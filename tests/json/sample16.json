@@ -83,6 +83,14 @@
         "items": [
             {
                 "class": "Root Folder",
+                "extension_blocks": [
+                    {
+                        "data": "10 00 00 00 c4 bc 3a 8f dd e7 d5 01 2c f0 a1 a4 0c 33 d7 01 d6 9d 3c c1 0c 33 d7 01 14 00",
+                        "signature": "0xBEEF0026",
+                        "size": 38,
+                        "version": 1
+                    }
+                ],
                 "guid": "59031A47-3F72-44A7-89C5-5595FE6B30EE",
                 "sort_index": "Users",
                 "sort_index_value": 68
@@ -91,8 +99,27 @@
                 "class": "Users files folder",
                 "delegate_class_id": "5E591A74-DF96-48D3-8D67-1733BCEE28BA",
                 "delegate_folder_id": "DFFACDC5-679F-4156-8947-C5C76BC0B67F",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-02-20T11:06:40+00:00",
+                        "creation_time": "2020-02-20T11:04:46+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 1680711,
+                            "sequence_number": 5
+                        },
+                        "first_extension_block_offset": 66,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "AppData",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 9
+                    }
+                ],
                 "file_entry": {
                     "class": "File entry",
+                    "extension_blocks": [],
                     "file_attribute_flags": 18,
                     "file_size": 0,
                     "flags": "Is directory",
@@ -103,6 +130,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-04-22T20:43:52+00:00",
+                        "creation_time": "2020-02-20T11:04:46+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 1680712,
+                            "sequence_number": 5
+                        },
+                        "first_extension_block_offset": 22,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Roaming",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -111,6 +156,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2020-03-03T08:04:38+00:00",
+                        "creation_time": "2020-02-20T11:04:46+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 1680713,
+                            "sequence_number": 5
+                        },
+                        "first_extension_block_offset": 24,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Microsoft",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 68,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 20,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -119,6 +182,24 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-04-23T15:06:40+00:00",
+                        "creation_time": "2020-02-20T11:04:46+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 1680714,
+                            "sequence_number": 5
+                        },
+                        "first_extension_block_offset": 22,
+                        "localized_name": null,
+                        "localized_name_offset": 0,
+                        "long_name": "Windows",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 64,
+                        "version": 9
+                    }
+                ],
                 "file_attribute_flags": 16,
                 "file_size": 0,
                 "flags": "Is directory",
@@ -127,6 +208,31 @@
             },
             {
                 "class": "File entry",
+                "extension_blocks": [
+                    {
+                        "access_time": "2021-04-23T15:04:00+00:00",
+                        "creation_time": "2014-10-27T04:05:08+00:00",
+                        "file_reference": {
+                            "mft_entry_index": 3301,
+                            "sequence_number": 3
+                        },
+                        "first_extension_block_offset": 22,
+                        "localized_name": "@shell32.dll,-21797",
+                        "localized_name_offset": 60,
+                        "long_name": "Recent",
+                        "long_name_offset": 46,
+                        "signature": "0xBEEF0004",
+                        "size": 102,
+                        "version": 9
+                    },
+                    {
+                        "first_extension_block_offset": 22,
+                        "shell_folder_identifier": "0C39A5CF-1A7A-40C8-BA74-8900E6DF5FCD",
+                        "signature": "0xBEEF0003",
+                        "size": 26,
+                        "version": 0
+                    }
+                ],
                 "file_attribute_flags": 17,
                 "file_size": 0,
                 "flags": "Is directory",
