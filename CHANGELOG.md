@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - Parse shell item extension blocks and expose them as `extension_blocks`.
+- Add `data.over_limit_char_counts` for `StringData` fields declared above 260 characters ([PR](https://github.com/Matmaus/LnkParse3/pull/39)).
 ### Fixed
 - Fix target data boundary in `LinkTargetIDList` items.
 
