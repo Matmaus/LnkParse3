@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) since v1.0.0.
 
 ## [Unreleased]
+
+## [1.7.0] - 2026-12-13
 ### Added
 - Parse shell item extension blocks and expose them as `extension_blocks`.
 - Add `data.over_limit_char_counts` for `StringData` fields declared above 260 characters ([PR](https://github.com/Matmaus/LnkParse3/pull/39)).
