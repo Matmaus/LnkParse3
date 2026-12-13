@@ -42,9 +42,9 @@ class LnkTargetBase:
 
         self.text_processor = TextProcessor(cp=self.cp)
 
-        start = self.SIZE_OF_TARGET_SIZE
-        end = start + self.size()
-        self._raw_target = self._raw[start:end]
+        # `size()` includes the ItemIDSize field, which is not part of the
+        # target data itself.
+        self._raw_target = self._raw[self.SIZE_OF_TARGET_SIZE : self.size()]
 
     def get_item_shell_fs_folder(self, flags: int) -> str:
         # FIXME: Can have many flags at once
