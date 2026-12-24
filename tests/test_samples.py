@@ -9,6 +9,7 @@ from contextlib import redirect_stdout
 from io import StringIO
 
 import LnkParse3
+from LnkParse3.info.network import Network
 from LnkParse3.target.network_location import NetworkLocation
 from LnkParse3.extra.metadata import SerializedPropertyStorage
 from LnkParse3.text_processor import TextProcessor
@@ -229,6 +230,23 @@ class TestSamples(unittest.TestCase):
             their = json.load(fp)
 
         self.assertDictEqual(our, their)
+
+
+class TestNetwork(unittest.TestCase):
+    def test_network_provider_type(self):
+        for value, name in (
+            (0x001A0000, 'WNNC_NET_AVID'),
+            (0x002E0000, 'WNNC_NET_DAV'),
+            (0x00200000, 'WNNC_NET_DECORB'),
+            (0x00020000, 'WNNC_NET_LANMAN'),
+            (0x00280000, None),
+        ):
+            with self.subTest(msg=hex(value)):
+                # LinkInfo with only the offset of CommonNetworkRelativeLink set
+                link_info = struct.pack('<7I', 0, 28, 2, 0, 0, 28, 0)
+                link = struct.pack('<5I', 20, 2, 20, 0, value)
+                info = Network(indata=link_info + link)
+                self.assertEqual(info.network_provider_type(), name)
 
 
 if __name__ == '__main__':
