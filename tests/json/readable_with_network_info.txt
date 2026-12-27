@@ -185,7 +185,7 @@ Windows Shortcut Information:
          Common network relative link flags: 3
          Net name offset: 20
          Device name offset: 41
-         Network provider type: WNNC_NET_DECORB
+         Network provider type: WNNC_NET_LANMAN
          Net name: \\10.0.0.150\LMmetal
          Device name: 'Z:'
       Location: Network

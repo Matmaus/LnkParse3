@@ -125,7 +125,7 @@
             "device_name_offset": 41,
             "net_name": "\\\\10.0.0.150\\LMmetal",
             "net_name_offset": 20,
-            "network_provider_type": "WNNC_NET_DECORB",
+            "network_provider_type": "WNNC_NET_LANMAN",
             "r_network_provider_type": "0x20000"
         },
         "volume_id_offset": 0
